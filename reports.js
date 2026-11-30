@@ -253,6 +253,25 @@ const REPORTS = [
             "Complete Qt weight recognition routine.",
         ],
     },
+    {
+        week: "2026-11-16",
+        completed: [
+            "Completed the Qt workout planning screen and its associated sub-presets on the new Qt branch.",
+            "Added GUI styling and increased font size on the new Qt branch.",
+            "Fixed crashes on the new Qt branch.",
+            "Filled out the app website with reports per week.",
+            "Filled out current requirements: what and who made each part of the app.",
+            "Added the final description of the app to the website.",
+        ],
+        planned: [
+            "Complete the Qt workout screen.",
+            "Complete the Qt weight recognition routine.",
+            "Add entries to the SRS revision history to reflect changes made after the SRS demo.",
+            "Create a commit log as per requirements.",
+            "Continue filling out the SRS with feedback provided by Mary.",
+            "Continue working on final app polishing, possibly by finding holes during the filling out of the SRS.",
+        ],
+    },
 ];
 
 function makeElement(tag, className, text) {
