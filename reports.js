@@ -272,6 +272,38 @@ const REPORTS = [
             "Continue working on final app polishing, possibly by finding holes during the filling out of the SRS.",
         ],
     },
+    {
+        week: "2026-11-23",
+        image: {
+            src: "docs/images/qt-debugging.png",
+            alt: "Debugging the Qt workout screen in VS Code, with a pushup set overlay and reps-remaining counter showing over a magenta missing-texture placeholder for the camera feed",
+        },
+        completed: [
+            "Created a commit log for each member.",
+            "Created a new workout loading screen that loads the camera and OCR.",
+            "Created new workout and post-workout screens.",
+            "Added performance report viewing.",
+            "Created a new saved workouts menu.",
+            "Tested and rebuilt OCR interaction in the GUI.",
+            "Added instruction images to workout sessions in the GUI.",
+            "Tested and verified pose tracking in the GUI.",
+            "Verified GUI branch readiness for the demo and merged it to main.",
+            "Completed the other remaining incomplete Desktop App GUI requirements.",
+            "Finished the upper-body exercise trackers.",
+            "Added the lateral raise exercise.",
+            "Updated webcam trackers so each exercise accurately tracks using the correct tracking method.",
+            "Updated the website to reflect current requirements covered by the newest commits.",
+            "Added some additional styling to the website, specifically a background image for the header.",
+        ],
+        planned: [
+            "Verify SRS content readiness.",
+            "Update the SRS interfaces section.",
+            "Follow notes from the SRS demo to revise the SRS before turning it in.",
+            "Add executables of the app to GitHub releases.",
+            "Adjust Test IDs to Requirements IDs according to updated requirements.",
+            "Organize materials for the project demo.",
+        ],
+    },
 ];
 
 function makeElement(tag, className, text) {
