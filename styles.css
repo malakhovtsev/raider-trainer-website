@@ -31,9 +31,13 @@ a {
 }
 
 .site-header {
+    position: relative;
     padding: 5.5rem 0 4.5rem;
     color: #f5f6f8;
-    background: #2b2f38;
+    background:
+        linear-gradient(160deg, rgba(20, 22, 28, 0.93), rgba(43, 47, 56, 0.88)),
+        url("docs/images/lateral-raise-tutorial.png") center 25% / cover no-repeat;
+    background-attachment: fixed, fixed;
 }
 
 .eyebrow,
@@ -381,6 +385,7 @@ h2 {
 
     .site-header {
         padding: 3rem 0 2.25rem;
+        background-attachment: scroll, scroll;
     }
 
     main {
